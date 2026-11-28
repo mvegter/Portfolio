@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/mvegter/Portfolio#readme",
   "dependencies": {
-    "@mvegter/scrapedin": "1.2.0",
+    "@mvegter/scrapedin": "1.2.1",
     "@octokit/graphql": "9.0.3",
     "handlebars": "4.7.9",
     "minify": "7.2.2",
