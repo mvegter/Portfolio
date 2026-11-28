@@ -21,11 +21,11 @@
   },
   "homepage": "https://github.com/mvegter/Portfolio#readme",
   "dependencies": {
-    "@mvegter/scrapedin": "1.1.0",
-    "@octokit/graphql": "4.8.0",
-    "handlebars": "4.7.7",
+    "@mvegter/scrapedin": "1.2.0",
+    "@octokit/graphql": "9.0.3",
+    "handlebars": "4.7.9",
     "minify": "7.2.2",
-    "morgan": "1.10.0",
+    "morgan": "1.10.1",
     "winston": "3.7.2"
   },
   "devDependencies": {
